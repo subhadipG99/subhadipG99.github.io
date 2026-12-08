@@ -1,0 +1,1 @@
+Save your portrait as profile.jpg in this assets folder. The homepage will show it automatically. Until then, the initials SG appear in its place.
